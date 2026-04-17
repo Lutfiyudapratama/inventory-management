@@ -1,0 +1,8 @@
+{
+  "inventory" :[
+    {
+        "nama_barang": "laptop",
+        "stok": "10"
+    }
+  ]
+}
